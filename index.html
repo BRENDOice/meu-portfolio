@@ -313,6 +313,42 @@
             </div>
           </div>
         </div>
+
+        <!-- Coluna Visual: Avatar 3D Interativo de Brendo Lima -->
+        <div class="about-avatar-wrapper reveal">
+          <div class="avatar-card">
+            <div class="avatar-card-top">
+              <div class="avatar-live-tag">
+                <span class="pulse-dot"></span>
+                <span class="lang-pt">AVATAR 3D VIVO</span>
+                <span class="lang-en">LIVE 3D AVATAR</span>
+              </div>
+              <span class="avatar-tech-badge">THREE.JS // WEBGL</span>
+            </div>
+
+            <div class="avatar-canvas-container" id="avatarContainer">
+              <canvas id="avatarCanvas" aria-label="Avatar 3D interativo de Brendo Lima"></canvas>
+              <div class="avatar-hint">
+                <i class="fa-solid fa-arrows-up-down-left-right"></i>
+                <span class="lang-pt">Mova o cursor para interagir</span>
+                <span class="lang-en">Move cursor to interact</span>
+              </div>
+            </div>
+
+            <div class="avatar-card-bottom">
+              <div class="avatar-stat">
+                <small class="lang-pt">ESTILO</small>
+                <small class="lang-en">STYLE</small>
+                <strong>Cachos Loiros &amp; Óculos</strong>
+              </div>
+              <div class="avatar-stat">
+                <small class="lang-pt">MOTOR GRÁFICO</small>
+                <small class="lang-en">GRAPHICS ENGINE</small>
+                <strong style="color: var(--primary);">Three.js PBR 60 FPS</strong>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -832,6 +868,10 @@
     <i class="fa-solid fa-arrow-up"></i>
   </button>
 
+  <!-- Three.js 3D Engine para o Avatar -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js" crossorigin="anonymous" defer></script>
+  <!-- Script do Avatar 3D Interativo de Brendo Lima -->
+  <script src="./Assets/js/avatar.js" defer></script>
   <!-- Script Oficial -->
   <script src="./Assets/js/script.js" defer></script>
 
