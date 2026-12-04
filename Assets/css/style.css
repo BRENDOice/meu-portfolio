@@ -948,144 +948,12 @@ body.light .floating-card {
 }
 
 /* ==========================================================================
-   SOBRE MIM SECTION & AVATAR 3D
+   SOBRE MIM SECTION
    ========================================================================== */
 .about-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.18fr) minmax(320px, 0.82fr);
-  gap: clamp(30px, 4vw, 55px);
-  align-items: center;
-}
-
-/* Card Holográfico do Avatar 3D */
-.about-avatar-wrapper {
-  position: relative;
-  width: 100%;
-}
-
-.avatar-card {
-  position: relative;
-  background: linear-gradient(145deg, rgba(7, 16, 38, 0.85) 0%, rgba(3, 8, 20, 0.95) 100%);
-  border: 1px solid var(--border-subtle);
-  border-radius: 20px;
-  padding: 22px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(0, 240, 255, 0.08);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  overflow: hidden;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
-}
-
-.avatar-card:hover {
-  border-color: rgba(0, 240, 255, 0.35);
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 45px rgba(0, 240, 255, 0.16);
-  transform: translateY(-4px);
-}
-
-.avatar-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 12px;
-  font-size: 11px;
-}
-
-.avatar-live-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  color: var(--primary);
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  font-size: 10px;
-}
-
-.avatar-live-tag .pulse-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--primary);
-  box-shadow: 0 0 10px var(--primary);
-  animation: pulse 1.5s infinite;
-}
-
-.avatar-tech-badge {
-  font-family: monospace;
-  font-size: 10px;
-  color: var(--text-dark);
-  letter-spacing: 0.5px;
-}
-
-.avatar-canvas-container {
-  position: relative;
-  width: 100%;
-  height: 430px;
-  display: flex;
-  align-items: center;
+  grid-template-columns: minmax(0, 920px);
   justify-content: center;
-  border-radius: 14px;
-  background: radial-gradient(circle at 50% 50%, rgba(0, 240, 255, 0.07) 0%, transparent 70%);
-  cursor: grab;
-}
-
-.avatar-canvas-container:active {
-  cursor: grabbing;
-}
-
-#avatarCanvas {
-  width: 100%;
-  height: 100%;
-  display: block;
-  outline: none;
-}
-
-.avatar-hint {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 5px 12px;
-  border-radius: 20px;
-  background: rgba(3, 8, 20, 0.75);
-  border: 1px solid rgba(0, 240, 255, 0.18);
-  color: var(--text-soft);
-  font-size: 10px;
-  letter-spacing: 0.5px;
-  pointer-events: none;
-  backdrop-filter: blur(6px);
-  transition: opacity 0.3s;
-}
-
-.avatar-card:hover .avatar-hint {
-  opacity: 0.5;
-}
-
-.avatar-card-bottom {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-top: 14px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border-subtle);
-}
-
-.avatar-stat small {
-  display: block;
-  color: var(--text-dark);
-  font-size: 9.5px;
-  letter-spacing: 0.5px;
-  margin-bottom: 2px;
-}
-
-.avatar-stat strong {
-  display: block;
-  font-size: 11.5px;
-  color: var(--text);
-  font-weight: 600;
 }
 
 .about-content {
@@ -1897,8 +1765,6 @@ body {
   .hero-social { justify-content: center; }
   .hero-visual { width: min(100%, 600px); min-height: 470px; margin-inline: auto; }
   .scroll-down { display: none; }
-  .about-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-  .avatar-canvas-container { height: 380px; }
   .contact-box { gap: 30px; padding: 35px; }
 }
 
@@ -1999,7 +1865,6 @@ body {
   .floating-card i { font-size: 14px; }
   
   .about-info { grid-template-columns: minmax(0, 1fr); }
-  .avatar-canvas-container { height: 320px; }
   .skills-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .skill-card { padding: 20px; }
   .skill-card p { min-height: 0; }

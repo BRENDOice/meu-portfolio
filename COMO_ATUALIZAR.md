@@ -86,25 +86,3 @@ No arquivo `index.html`, procure os pontos marcados com comentários em maiúscu
    ```
 
 O carrossel reconhece e calcula a rolagem automaticamente!
-
----
-
-## 5. Como Personalizar o Avatar 3D Interativo
-
-O modelo 3D do seu busto fica na seção **"Sobre Mim"** e foi construído de forma procedural em Three.js no arquivo:
-* `Assets/js/avatar.js`
-
-### Alterar Cores e Estilo do Avatar:
-No topo de `Assets/js/avatar.js`, você encontra o objeto `COLORS`:
-```javascript
-const COLORS = {
-  skin: 0xb57850,       // Tom de pele
-  hairDark: 0x130e0a,   // Raiz e laterais do cabelo
-  hairBlonde: 0xd6ba72, // Mechas e cachos loiros
-  glasses: 0x1b1d24,    // Armação dos óculos
-  hoodie: 0x091428,     // Cor do moletom
-  trim: 0x00f0ff,       // Detalhes em ciano neon
-};
-```
-Você pode alterar cores, iluminação e rotações a qualquer momento sem precisar de programas externos de 3D.
-
